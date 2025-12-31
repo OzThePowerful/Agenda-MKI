@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AgendaMark1", "AgendaMark1.csproj", "{933CF994-AA36-1114-25C2-B4DABD473813}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{933CF994-AA36-1114-25C2-B4DABD473813}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{933CF994-AA36-1114-25C2-B4DABD473813}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{933CF994-AA36-1114-25C2-B4DABD473813}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{933CF994-AA36-1114-25C2-B4DABD473813}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {273BB113-9301-43AB-ADCB-E2676FD87FCA}
+	EndGlobalSection
+EndGlobal

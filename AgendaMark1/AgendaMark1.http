@@ -1,0 +1,6 @@
+@AgendaMark1_HostAddress = http://localhost:5093
+
+GET {{AgendaMark1_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
